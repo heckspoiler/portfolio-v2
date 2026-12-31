@@ -22,9 +22,9 @@ export const PROJECTS: Project[] = [
     slug: 'calvaquiz',
     status: 'production',
     image:
-      'https://res.cloudinary.com/dd8brfluh/image/upload/v1782507513/calvaquiz_duggkd.png',
+      'https://res.cloudinary.com/dd8brfluh/image/upload/v1782507513/calvaquiz-bild_l9lcjb.png',
     video:
-      'https://res.cloudinary.com/dd8brfluh/video/upload/v1782507486/calvaquiz_uzw7up.mov',
+      'https://res.cloudinary.com/dd8brfluh/video/upload/v1782507486/calvaquiz-neu.mov',
     name: 'calvaquiz',
     shortDescription: projectTexts.calvaquiz.short,
     longDescription: projectTexts.calvaquiz.long,
