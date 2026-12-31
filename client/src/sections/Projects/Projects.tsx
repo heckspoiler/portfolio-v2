@@ -54,7 +54,9 @@ export function Projects() {
                     }`}
                     style={{ transitionDelay: `${200 + index * 100}ms` }}
                   >
-                    <div className={styles.arrow}>
+                    <div
+                      className={`${styles.arrow} ${isActive ? styles.arrowActive : ''}`}
+                    >
                       <img src="/assets/svgs/projects/arrow-before.svg" alt="" />
                     </div>
                     <a
@@ -80,12 +82,6 @@ export function Projects() {
         </section>
 
         <section className={`${styles.subsection} ${styles.subsectionRight}`}>
-          {' '}
-          {selected === null && (
-            <div className={styles.placeholder}>
-              <img src={PLACEHOLDER} alt="" />
-            </div>
-          )}
           <div
             className={`${styles.preview} ${
               loaded ? styles.previewLoaded : ''
@@ -94,7 +90,11 @@ export function Projects() {
             onMouseEnter={() => selected && setShowVideo(true)}
             onMouseLeave={() => setShowVideo(false)}
           >
-            {' '}
+            {selected === null && (
+              <div className={styles.placeholder}>
+                <img src={PLACEHOLDER} alt="" />
+              </div>
+            )}
             <ProjectsOverlay
               selected={selected}
               isOverlayVisible={overlayOpen}
